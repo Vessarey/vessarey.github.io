@@ -14,4 +14,4 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-Sitemap: https://vessarey.github.io/tidewindow/sitemap.xml
+Sitemap: https://thetidewindow.com/sitemap.xml
